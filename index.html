@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта сайта OEMEN</title>
+</head>
+
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            background-color: #1b1b1b;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .main {
+            max-width: 1200px;
+            padding: 20px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .link_container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .link_item {
+            padding: 20px;
+            border: 1px solid #ffffff;
+            border-radius: 20px;
+            transition: all .3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            overflow: hidden;
+        }
+
+        .link_item:hover {
+            color: #1b1b1b;
+            background-color: #ffffff;
+        }
+
+        .hint {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .link_item__link {
+            opacity: .6;
+            font-size: 12px;
+        }
+        .link_item__title {
+            text-transform:uppercase;
+        }
+        .link_item__link {
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+        @media (max-width:1200px) {
+            .link_container {
+            grid-template-columns: 1fr 1fr ;
+        }
+        
+        }
+         @media (max-width:800px) {
+            .link_container {
+            grid-template-columns: 1fr  ;
+        }
+        
+        }
+    </style>
+    <main class="main">
+        <h1>OEMEN</h1>
+        <div class="hint">
+            <p>
+                куки удаление
+            </p>
+            <p>
+                deleteCookie('auth_user') <br>deleteCookie('selected_client')
+            </p>
+            <p>
+                код смс 1234
+            </p>
+        </div>
+
+        <div class="link_container">
+            <a href="https://khlebanton.github.io/oemen/" class="link_item">
+                <span class="link_item__title">
+                    Главная
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/catalog.html" class="link_item">
+                <span class="link_item__title">
+                    Каталог
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/catalog.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/search.html" class="link_item">
+                <span class="link_item__title">
+                    Поиск
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/search.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/catalog_list.html" class="link_item">
+                <span class="link_item__title">
+                    Каталог лист 
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/catalog_list.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/product.html" class="link_item">
+                <span class="link_item__title">
+                    Карточка товара 
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/product.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/product_no_aviab.html" class="link_item">
+                <span class="link_item__title">
+                    Карточка товара(без наличия ) 
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/product_no_aviab.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/politic.html" class="link_item">
+                <span class="link_item__title">
+                    Политика
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/politic.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/404.html" class="link_item">
+                <span class="link_item__title">
+                    404
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/404.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/cart.html" class="link_item">
+                <span class="link_item__title">
+                    подборки
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/cart.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/cart2.html" class="link_item">
+                <span class="link_item__title">
+                    подборки v2
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/cart2.html
+                </span>
+            </a>
+            <a href="https://khlebanton.github.io/oemen/prices.html" class="link_item">
+                <span class="link_item__title">
+                    прайсы
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/prices.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/prices_detail.html" class="link_item">
+                <span class="link_item__title">
+                    прайсы детальная
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/prices_detail.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/sales.html" class="link_item">
+                <span class="link_item__title">
+                    акции
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/sales.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/sales_detail.html" class="link_item">
+                <span class="link_item__title">
+                    акции детальная
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/sales_detail.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/contact.html" class="link_item">
+                <span class="link_item__title">
+                    контакты
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/contact.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/lk_mng.html" class="link_item">
+                <span class="link_item__title">
+                    лк манагер
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/lk_mng.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/saved_carts.html" class="link_item">
+                <span class="link_item__title">
+                    Сохраненные подборки
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/saved_carts.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/saved_cart_detail.html" class="link_item">
+                <span class="link_item__title">
+                    Сохраненные подборки деталь
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/saved_cart_detail.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/saved_cart_detail2.html" class="link_item">
+                <span class="link_item__title">
+                    Сохраненные подборки деталь v2
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/saved_cart_detail2.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/favorite.html" class="link_item">
+                <span class="link_item__title">
+                    Избранное
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/favorite.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/looked.html" class="link_item">
+                <span class="link_item__title">
+                    Просмотренное
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/looked.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/clients.html" class="link_item">
+                <span class="link_item__title">
+                    лк клиенты
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/clients.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/history_prices.html" class="link_item">
+                <span class="link_item__title">
+                     История выгруженных прайсов  
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/history_prices.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/history_prices_detail.html" class="link_item">
+                <span class="link_item__title">
+                    История выгруженных прайсов деталь
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/history_prices_detail.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/bookings.html" class="link_item">
+                <span class="link_item__title">
+                    Резервы по клиентам
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/bookings.html
+                </span>
+            </a>
+             <a href="https://khlebanton.github.io/oemen/lk_client.html" class="link_item">
+                <span class="link_item__title">
+                    лк клиент 
+                </span>
+                <span class="link_item__link">
+                    https://khlebanton.github.io/oemen/lk_client.html
+                </span>
+            </a>
+        </div>
+    </main>
+</body>
+
+</html>
